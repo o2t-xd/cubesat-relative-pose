@@ -1,4 +1,3 @@
-[README_1.md](https://github.com/user-attachments/files/35685066/README_1.md)
 # 🛰️ CubeSat Relative Pose Estimation
 
 Предсказание **относительного поворота кубсата** по двум последовательным снимкам с помощью небольшой CNN, обученной с нуля, и **геодезической функции потерь** на SO(3).
